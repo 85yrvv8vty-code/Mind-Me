@@ -1,0 +1,1629 @@
+{
+  "todos": [
+    {
+      "id": "mv3n2yhve2b8t",
+      "text": "Pay biils",
+      "cat": "personal",
+      "urgency": "med",
+      "deadline": "2026-10-12",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mv9mea1u2lsn2",
+      "text": "hire someone for NIE",
+      "cat": "personal",
+      "urgency": "high",
+      "deadline": "2026-11-01",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mvs7g2z0ag0zy",
+      "text": "Black going-out bag",
+      "cat": "mvs7g2z0u6ycq",
+      "urgency": "low",
+      "deadline": "",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mvs7g2z0wo32m",
+      "text": "New boots (brown or black)",
+      "cat": "mvs7g2z0u6ycq",
+      "urgency": "low",
+      "deadline": "",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mvs7g2z03r6nw",
+      "text": "Fun pants",
+      "cat": "mvs7g2z0u6ycq",
+      "urgency": "low",
+      "deadline": "",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mvs7g2z0l1z5e",
+      "text": "Fun earrings",
+      "cat": "mvs7g2z0u6ycq",
+      "urgency": "low",
+      "deadline": "",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mvs7g2z0wl77s",
+      "text": "Fringe scarf",
+      "cat": "mvs7g2z0u6ycq",
+      "urgency": "low",
+      "deadline": "",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mwm7rvd8004cu",
+      "text": "Public policy eval final 7page",
+      "cat": "personal",
+      "urgency": "med",
+      "deadline": "2027-01-19",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mwm7seukn057f",
+      "text": "Final for public policy t&p",
+      "cat": "personal",
+      "urgency": "med",
+      "deadline": "2027-01-19",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    },
+    {
+      "id": "mx4x0fvwib55n",
+      "text": "Evaluation of Public Policies",
+      "cat": "personal",
+      "urgency": "low",
+      "deadline": "2027-01-18",
+      "time": "",
+      "endTime": "",
+      "check": 0
+    }
+  ],
+  "todoBoards": [
+    {
+      "id": "personal",
+      "name": "Personal",
+      "color": "pink",
+      "important": true
+    },
+    {
+      "id": "professional",
+      "name": "Professional",
+      "color": "olive",
+      "important": true
+    },
+    {
+      "id": "mvs7g2z0u6ycq",
+      "name": "Shopping",
+      "color": "peach",
+      "important": false
+    }
+  ],
+  "todoMigrated": true,
+  "countdowns": [
+    {
+      "id": "mv3nfgbpttqg9",
+      "label": "Birthday",
+      "date": "2027-04-15"
+    },
+    {
+      "id": "mv3ng441cu3d9",
+      "label": "End of Classees",
+      "date": "2027-04-23"
+    },
+    {
+      "id": "mv3ngmxv8zvp6",
+      "label": "End of 2026",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "mv3nhpo1tsr1f",
+      "label": "Lease Ends",
+      "date": "2027-06-30"
+    },
+    {
+      "id": "mww7ajs0xjn1z",
+      "label": "Final Project T&P",
+      "date": "2027-01-19"
+    },
+    {
+      "id": "mww7b7zv93gd6",
+      "label": "Leaving for break",
+      "date": "2026-12-20"
+    }
+  ],
+  "habits": {},
+  "weeklyHabits": {
+    "week-2026-08-17": {},
+    "week-2026-09-27": {},
+    "week-2026-10-04": {},
+    "week-2026-10-11": {},
+    "week-2026-10-18": {},
+    "week-2026-10-25": {},
+    "week-2026-11-08": {},
+    "week-2026-11-15": {},
+    "week-2026-11-22": {},
+    "week-2026-11-29": {
+      "Morning Diligence": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Healthy Sleep": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Reading": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Workout": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Clean Eating": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Fog Free": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Save Money": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "Light Scrolling": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  },
+  "streaks": {},
+  "earnedAch": [
+    "scholar",
+    "networker",
+    "firstStep"
+  ],
+  "xp": 51,
+  "prideRating": 0,
+  "calEvents": [
+    {
+      "id": "mt0bvaq34yu07",
+      "title": "Perplexity Chat",
+      "date": "2026-08-20",
+      "start": "17:00",
+      "end": "18:00",
+      "color": "#A35738"
+    }
+  ],
+  "importedEvents": [],
+  "vocab": [],
+  "books": [
+    {
+      "id": "mt0bsr8ousk4n",
+      "title": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "pages": 400,
+      "current": 400,
+      "cover": "",
+      "color": "#F28C70",
+      "categories": [
+        "AI & Tech",
+        "Sociology"
+      ]
+    },
+    {
+      "id": "mt0bsr8o6rv0a",
+      "title": "Nexus",
+      "author": "Yuval Noah Harari",
+      "pages": 528,
+      "current": 528,
+      "cover": "",
+      "color": "#7B4B94",
+      "categories": [
+        "History",
+        "AI & Tech",
+        "Sociology"
+      ]
+    },
+    {
+      "id": "mt0bsr8o1rvsv",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "pages": 443,
+      "current": 443,
+      "cover": "",
+      "color": "#696845",
+      "categories": [
+        "History",
+        "Anthropology"
+      ]
+    },
+    {
+      "id": "mt0bsr8on9e6r",
+      "title": "First Principles",
+      "author": "Thomas E. Ricks",
+      "pages": 432,
+      "current": 432,
+      "cover": "",
+      "color": "#3E5C76",
+      "categories": [
+        "History",
+        "Politics"
+      ]
+    },
+    {
+      "id": "muy7a7cr4aa43",
+      "title": "The Chaos Machine",
+      "author": "Max Fisher,",
+      "categories": [
+        "AI & Tech",
+        "Politics",
+        "Sociology"
+      ],
+      "color": "#F28C70",
+      "pages": 352,
+      "current": 352
+    },
+    {
+      "id": "mvfer6zz76kom",
+      "title": "Abundance",
+      "author": "Ezra Klien",
+      "categories": [
+        "Politics"
+      ],
+      "color": "#7B4B94",
+      "pages": 300,
+      "current": 300
+    },
+    {
+      "id": "mvfetwanf4b3k",
+      "title": "The Anthropocene Reviewed",
+      "author": "John Green",
+      "categories": [
+        "Anthropology",
+        "Sociology"
+      ],
+      "color": "#696845",
+      "pages": 100,
+      "current": 35
+    }
+  ],
+  "faces": [
+    {
+      "id": "mwavjxm9h8hhh",
+      "name": "Brooke Starr",
+      "where": "Deputy Chief of Staff - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (503) 347-7264",
+      "linkedin": "",
+      "notes": "Email: brooke_starr@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Personal cell. Last talked about the permitting bill.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm94fcd8",
+      "name": "Alexandra Slocum",
+      "where": "Legislative Director - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 228-5472",
+      "linkedin": "",
+      "notes": "Email: alexandra_slocum@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about the permitting bill.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm93wrb2",
+      "name": "Peter Barrett",
+      "where": "Senior Advisor - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 228-6057",
+      "linkedin": "",
+      "notes": "Email: peter_barrett@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Need his personal contact!",
+      "category": "Senate",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9mjfv3",
+      "name": "Christine Harbin",
+      "where": "Director of External Affairs and Strategic Partnerships - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 560-1691",
+      "linkedin": "",
+      "notes": "Email: christine_harbin@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about the permitting bill.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm94hsdl",
+      "name": "Miranda Dabney",
+      "where": "Deputy Communications Director - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (918) 859-7396",
+      "linkedin": "",
+      "notes": "Email: mirandakdabney@gmail.com (personal) / miranda_dabney@armstrong.senate.gov (work). Coworker in Sen. Armstrong's office in summer 2026. Personal number. Last talked about the permitting bill.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9bwlqa",
+      "name": "Henry Kane",
+      "where": "Policy Advisor - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (918) 804-7771",
+      "linkedin": "",
+      "notes": "Email: henry_kane@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Personal cell. Last talked about the midterms.",
+      "category": "Senate",
+      "lastContact": "2026-11-05",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9racvf",
+      "name": "John Morseau",
+      "where": "Policy Advisor - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 228-5462",
+      "linkedin": "",
+      "notes": "Email: john_morseau@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about the midterms.",
+      "category": "Senate",
+      "lastContact": "2026-11-05",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9gh0h3",
+      "name": "Audrey Trussell",
+      "where": "Legislative Assistant - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 228-5471",
+      "linkedin": "",
+      "notes": "Email: audrey_trussell@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about a book rec.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9796vh",
+      "name": "Kamdyn McClain",
+      "where": "Legislative Aide - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 224-0890",
+      "linkedin": "",
+      "notes": "Email: kamdyn_mcclain@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about the midterms.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9k2vm4",
+      "name": "Luke Rector",
+      "where": "Legislative Aide - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 253-0607",
+      "linkedin": "",
+      "notes": "Email: luke_rector@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last in touch summer 2026.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9uz364",
+      "name": "Nick Gigante",
+      "where": "Legislative Correspondent - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 803-1038",
+      "linkedin": "",
+      "notes": "Email: nick_gigante@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last talked about the midterms.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm9178s8",
+      "name": "Noah Rindermann",
+      "where": "Special Assistant - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 924-5978",
+      "linkedin": "",
+      "notes": "Email: noah_rindermann@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Last in touch summer 2026.",
+      "category": "Senate",
+      "lastContact": "2026-11-11",
+      "photo": ""
+    },
+    {
+      "id": "mwavjxm90wlkp",
+      "name": "Courtney Trigg",
+      "where": "Scheduler - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (771) 241-1001",
+      "linkedin": "",
+      "notes": "Email: courtney_trigg@armstrong.senate.gov.",
+      "category": "New",
+      "lastContact": "2026-11-11",
+      "photo": ""
+    },
+    {
+      "id": "mwavudlc2qyt7",
+      "name": "Aidan Waterfield",
+      "where": "Operations Coordinator - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 228-0431",
+      "linkedin": "",
+      "notes": "Email: aidan_waterfield@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026.",
+      "category": "Senate",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwavudlc7cirq",
+      "name": "Luke Rector",
+      "where": "Legislative Aide - Sen. Alan Armstrong (R-OK)",
+      "phone": "+1 (202) 253-0607",
+      "linkedin": "",
+      "notes": "Email: luke_rector@armstrong.senate.gov. Coworker in Sen. Armstrong's office in summer 2026. Reached out 11/10/2026.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbt5zdny",
+      "name": "Alex Khlopin",
+      "where": "Legislative Assistant - Sen. Jerry Moran (R-KS)",
+      "phone": "+1 (202) 224-6521",
+      "linkedin": "",
+      "notes": "Email: alex_khlopin@moran.senate.gov. Office: Dirksen 521. Last in touch summer 2026.",
+      "category": "Senate",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtpg1qa",
+      "name": "Benjamin Rizk",
+      "where": "Legislative Assistant - Rep. Lisa McClain (R-MI-09)",
+      "phone": "",
+      "linkedin": "",
+      "notes": "Email: benjamin.rizk@mail.house.gov. Met 7/23/2026 at 11 AM. KU alum connection. Last in touch summer 2026.",
+      "category": "Senate",
+      "lastContact": "2026-07-23",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbt8vzx1",
+      "name": "David Snider",
+      "where": "Rep. Joe Wilson (R-SC)",
+      "phone": "+1 (202) 550-3285",
+      "linkedin": "",
+      "notes": "Email: david.snider@mail.house.gov (work) / okiesnider@gmail.com (personal). Last talked about the midterms.",
+      "category": "Senate",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtx2hew",
+      "name": "Sarah",
+      "where": "",
+      "phone": "+1 (918) 457-0031",
+      "linkedin": "",
+      "notes": "Reach out after the wedding. Last talked about the midterms.",
+      "category": "Friends",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbt6c1yl",
+      "name": "Chris Giblin",
+      "where": "Principal - Ogilvy Government Relations",
+      "phone": "+1 (202) 247-0707",
+      "linkedin": "",
+      "notes": "Email: chris.giblin@ogilvygr.com. Met for lunch 7/16/2026 at 12 PM. Last talked about the midterms.",
+      "category": "Work",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtqf44z",
+      "name": "J. Alex Remy",
+      "where": "Policy Advisor - Brownstein Hyatt Farber Schreck",
+      "phone": "+1 (571) 830-7467",
+      "linkedin": "",
+      "notes": "Email: aremy@bhfs.com. Met when I escorted him to the Capitol. Direct line (202) 662-2191 (card is worn so double check).",
+      "category": "Work",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtu6m50",
+      "name": "Chad D. Tenpenny",
+      "where": "Attorney (Government Affairs and General Counsel) - Tenpenny Law (Leawood KS)",
+      "phone": "+1 (913) 609-4659",
+      "linkedin": "",
+      "notes": "Email: chad@tenpennylaw.com. Met through my dad. KU connection.",
+      "category": "Work",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtw2id9",
+      "name": "Sam Dorn",
+      "where": "VP of Policy and Government Affairs - New American Industrial Alliance",
+      "phone": "+1 (914) 582-3208",
+      "linkedin": "",
+      "notes": "Email: sam@newindustrials.org.",
+      "category": "Work",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtlign1",
+      "name": "Doug Blair",
+      "where": "Press Manager - Heritage Action",
+      "phone": "+1 (503) 956-9899",
+      "linkedin": "",
+      "notes": "Email: doug.blair@heritageaction.com. Maybe reach out about the midterms ASAP.",
+      "category": "Work",
+      "lastContact": "",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbt9ddno",
+      "name": "Alison Grigonis",
+      "where": "Senior Director for Product Privacy and Regulatory Legal - Perplexity AI",
+      "phone": "+1 (858) 774-0594",
+      "linkedin": "",
+      "notes": "Interviewed me for Perplexity's Government Affairs Associate role (Oct 2026). Didn't get it but we built a close relationship. Last talked about the midterms.",
+      "category": "Work",
+      "lastContact": "2026-09-16",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbtzfn3t",
+      "name": "Cindy Holscher",
+      "where": "Governor-elect of Kansas (D) - currently Kansas State Senator",
+      "phone": "+1 (913) 568-4293",
+      "linkedin": "",
+      "notes": "Worked together in Kansas. Personal number. Texted her 11/10/2026.",
+      "category": "Work",
+      "lastContact": "2026-11-10",
+      "photo": ""
+    },
+    {
+      "id": "mwc0vbbt4a6p8",
+      "name": "Silas Miller",
+      "where": "Kansas State Senator (D) - District 25",
+      "phone": "+1 (316) 554-6404",
+      "linkedin": "",
+      "notes": "Worked together in Kansas. Personal number. Texted him 11/5/2026.",
+      "category": "Work",
+      "lastContact": "2026-11-05",
+      "photo": ""
+    }
+  ],
+  "dbEntries": [
+    {
+      "id": "mvazvjrc2lorc",
+      "icon": "📌",
+      "title": "FREE Visits",
+      "category": "Bucket List",
+      "subcategory": "Madrid",
+      "url": "",
+      "notes": "- Tour of Congress \n(Fridays at 12:00 PM; online prior Saturday at 1:00 PM)   \n\n- Museo Nacional del Prado\n(Monday–Saturday 6:00 PM–8:00 PM, Sunday 5:00 PM–7:00 PM)\n\n- Museo Nacional Centro de Arte Reina Sofía\n(Monday & Wednesday–Saturday 7:00 PM–9:00 PM, Sunday 12:30 PM–2:30 PM; closed Tuesday)\n\n- Thyssen-Bornemisza National Museum\n(Mondays 12:00 PM–4:00 PM)\n\n- National Museum of Archaeology\n(Saturdays from 2:00 PM, Sundays 9:30 AM–3:00 PM)\n\n- Royal Palace of Madrid\n(Monday–Thursday 4:00 PM–6:00 PM October–March)\n\n- El Retiro Park\n(Daily 6:00 AM–10:00 PM fall/winter\n\n- Sandemans New Europe Madrid Free Tour\n(Departure slots at 10:00 AM, 11:00 AM, and 2:00 PM; tip-based)"
+    },
+    {
+      "id": "mvb2dijzldthb",
+      "icon": "📌",
+      "title": "Dinner or Drinks",
+      "category": "Bucket List",
+      "subcategory": "Madrid",
+      "url": "",
+      "notes": ""
+    },
+    {
+      "id": "mvb2l6e22qwn9",
+      "icon": "📌",
+      "title": "Website Additions",
+      "category": "Self Improvement",
+      "subcategory": "Website",
+      "url": "",
+      "notes": "- Put in books\n-Find update for mind maps\n- Put in contacts and WHEN CONTACTED page\n- Add good quote varity "
+    }
+  ],
+  "goals": [],
+  "ttBlocks": [],
+  "homework": [],
+  "budgetExpenses": [],
+  "customLinks": [
+    {
+      "label": "Drive",
+      "url": "https://drive.google.com/drive/home"
+    },
+    {
+      "label": "iCloud",
+      "url": "https://www.icloud.com/"
+    },
+    {
+      "label": "GMail",
+      "url": "https://mail.google.com/mail/u/0/#inbox"
+    },
+    {
+      "label": "Outlook",
+      "url": "https://outlook.cloud.microsoft/mail/inbox/id/AAQkADBlOTBiMGJkLTM1ZWUtNGZmNC04OTdlLWVhNjU2ZjkwZjdjZAAQAMQMfCEXOTFFn6CWAo1bdm0%3D"
+    },
+    {
+      "label": "Gemini",
+      "url": "https://gemini.google.com/app?canvas-id=im_228d526758936eeb"
+    },
+    {
+      "label": "Claude",
+      "url": "https://claude.ai/new"
+    },
+    {
+      "label": "Speechify",
+      "url": "https://app.speechify.com/home"
+    },
+    {
+      "label": "Moodle",
+      "url": "https://posgrado.uam.es/?redirect=0"
+    }
+  ],
+  "linkGroups": [
+    {
+      "id": "lg1",
+      "title": "National News",
+      "color": "rust",
+      "links": [
+        {
+          "id": "l1",
+          "label": "AP News",
+          "url": "https://apnews.com"
+        },
+        {
+          "id": "l2",
+          "label": "Reuters",
+          "url": "https://reuters.com"
+        },
+        {
+          "id": "l3",
+          "label": "NYT",
+          "url": "https://nytimes.com"
+        },
+        {
+          "id": "l4",
+          "label": "NPR",
+          "url": "https://npr.org"
+        },
+        {
+          "id": "l5",
+          "label": "PBS",
+          "url": "https://pbs.org"
+        }
+      ]
+    },
+    {
+      "id": "lg2",
+      "title": "Politics & Policy",
+      "color": "pink",
+      "links": [
+        {
+          "id": "l6",
+          "label": "Politico",
+          "url": "https://politico.com"
+        },
+        {
+          "id": "l7",
+          "label": "The Hill",
+          "url": "https://thehill.com"
+        },
+        {
+          "id": "l8",
+          "label": "Axios",
+          "url": "https://axios.com"
+        },
+        {
+          "id": "l9",
+          "label": "Roll Call",
+          "url": "https://rollcall.com"
+        }
+      ]
+    },
+    {
+      "id": "lg3",
+      "title": "Tech & AI",
+      "color": "olive",
+      "links": [
+        {
+          "id": "l10",
+          "label": "The Verge",
+          "url": "https://theverge.com"
+        },
+        {
+          "id": "l11",
+          "label": "Ars Technica",
+          "url": "https://arstechnica.com"
+        },
+        {
+          "id": "l12",
+          "label": "MIT Tech Review",
+          "url": "https://technologyreview.com"
+        }
+      ]
+    },
+    {
+      "id": "lg4",
+      "title": "Oklahoma News",
+      "color": "peach",
+      "links": [
+        {
+          "id": "l13",
+          "label": "The Oklahoman",
+          "url": "https://oklahoman.com"
+        },
+        {
+          "id": "l14",
+          "label": "Tulsa World",
+          "url": "https://tulsaworld.com"
+        },
+        {
+          "id": "l15",
+          "label": "OK Voice",
+          "url": "https://oklahomavoice.com"
+        }
+      ]
+    },
+    {
+      "id": "lg5",
+      "title": "Tools",
+      "color": "yellow",
+      "links": [
+        {
+          "id": "l16",
+          "label": "Claude",
+          "url": "https://claude.ai"
+        },
+        {
+          "id": "l17",
+          "label": "ChatGPT",
+          "url": "https://chat.openai.com"
+        },
+        {
+          "id": "l18",
+          "label": "Drive",
+          "url": "https://drive.google.com"
+        },
+        {
+          "id": "l19",
+          "label": "Gmail",
+          "url": "https://mail.google.com"
+        },
+        {
+          "id": "l20",
+          "label": "Substack",
+          "url": "https://substack.com"
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "spanish-core",
+      "name": "Spanish",
+      "kind": "lang",
+      "sideA": "Español",
+      "sideB": "English",
+      "items": [
+        {
+          "a": "el gobierno",
+          "b": "the government",
+          "cat": "politics"
+        },
+        {
+          "a": "Tuvo",
+          "b": "(He/she) had",
+          "cat": "verbs"
+        },
+        {
+          "a": "Dice que",
+          "b": "(he/she) says that",
+          "cat": "phrases"
+        },
+        {
+          "a": "A ver",
+          "b": "let's see (sometimes alright/um/etc?)",
+          "cat": "phrases"
+        },
+        {
+          "a": "Que dicha",
+          "b": "What joy",
+          "cat": "phrases"
+        },
+        {
+          "a": "Hasta qué",
+          "b": "until",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "hoy/ayer/mañana",
+          "b": "today / yesterday / tomorrow",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Sueña muy rico",
+          "b": "Sounds very good",
+          "cat": "phrases"
+        },
+        {
+          "a": "Jan me dijo qué",
+          "b": "Jan told me that",
+          "cat": "phrases"
+        },
+        {
+          "a": "Quiero poder",
+          "b": "I want to be able to",
+          "cat": "phrases"
+        },
+        {
+          "a": "Por eso",
+          "b": "that's why",
+          "cat": "phrases"
+        },
+        {
+          "a": "Mucho gusto",
+          "b": "Nice to meet you",
+          "cat": "phrases"
+        },
+        {
+          "a": "Que bueno verte",
+          "b": "good to see you",
+          "cat": "phrases"
+        },
+        {
+          "a": "Esto estuvo",
+          "b": "That(this) was",
+          "cat": "phrases"
+        },
+        {
+          "a": "con mucho gusto",
+          "b": "with pleasure/you're welcome",
+          "cat": "phrases"
+        },
+        {
+          "a": "Qué piensas de eso",
+          "b": "What do you think about this",
+          "cat": "phrases"
+        },
+        {
+          "a": "Qué haces",
+          "b": "What are you doing",
+          "cat": "phrases"
+        },
+        {
+          "a": "hago (hace)",
+          "b": "I do ____",
+          "cat": "verbs"
+        },
+        {
+          "a": "No puedo",
+          "b": "I can't",
+          "cat": "phrases"
+        },
+        {
+          "a": "Sabes",
+          "b": "Do you know ____",
+          "cat": "verbs"
+        },
+        {
+          "a": "Conozco",
+          "b": "I know (a person)",
+          "cat": "verbs"
+        },
+        {
+          "a": "se como",
+          "b": "I know (how)",
+          "cat": "phrases"
+        },
+        {
+          "a": "Llevo.../Lleva...",
+          "b": "I wear... He/She wears...",
+          "cat": "verbs"
+        },
+        {
+          "a": "salgo temprano",
+          "b": "I leave early",
+          "cat": "phrases"
+        },
+        {
+          "a": "Quieres venir conmigo?",
+          "b": "Do you want to come with me?",
+          "cat": "phrases"
+        },
+        {
+          "a": "Eso no es mío",
+          "b": "That's not mine.",
+          "cat": "phrases"
+        },
+        {
+          "a": "Nosotros/Nuestros",
+          "b": "We/ours",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Entiendo tu punto de vista pero...",
+          "b": "I understand your point of view but...",
+          "cat": "phrases"
+        },
+        {
+          "a": "voy a ver",
+          "b": "I am going to see",
+          "cat": "phrases"
+        },
+        {
+          "a": "Que está haciendo",
+          "b": "What are you doing?",
+          "cat": "phrases"
+        },
+        {
+          "a": "Ven aquí",
+          "b": "come here",
+          "cat": "phrases"
+        },
+        {
+          "a": "Ella dijo que quiere x en lugar de y",
+          "b": "she said she wants x instead of y",
+          "cat": "phrases"
+        },
+        {
+          "a": "A mi tambien",
+          "b": "I do too/me too",
+          "cat": "phrases"
+        },
+        {
+          "a": "A mi tampoco",
+          "b": "me neither",
+          "cat": "phrases"
+        },
+        {
+          "a": "también/tampoco",
+          "b": "also/neither",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Estoy probando",
+          "b": "I'm trying",
+          "cat": "phrases"
+        },
+        {
+          "a": "Que cosí",
+          "b": "How cute",
+          "cat": "phrases"
+        },
+        {
+          "a": "Tengo puesto",
+          "b": "I have on",
+          "cat": "phrases"
+        },
+        {
+          "a": "Hambre / sed (tiene)",
+          "b": "Hungry / thirsty",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Tengo sueño",
+          "b": "I'm tired",
+          "cat": "phrases"
+        },
+        {
+          "a": "Tengo ganas de",
+          "b": "I feel like ...",
+          "cat": "phrases"
+        },
+        {
+          "a": "Quieres",
+          "b": "Do you want to ...",
+          "cat": "verbs"
+        },
+        {
+          "a": "Estaba bromeando",
+          "b": "I was joking",
+          "cat": "phrases"
+        },
+        {
+          "a": "Era un chiste",
+          "b": "It was a joke",
+          "cat": "phrases"
+        },
+        {
+          "a": "cuéntame",
+          "b": "Tell me",
+          "cat": "phrases"
+        },
+        {
+          "a": "me cae bien",
+          "b": "I like him/her (as a person)",
+          "cat": "phrases"
+        },
+        {
+          "a": "Está claro",
+          "b": "Clearly",
+          "cat": "phrases"
+        },
+        {
+          "a": "Somos los únicos que",
+          "b": "We are the only that",
+          "cat": "phrases"
+        },
+        {
+          "a": "Como Como Como",
+          "b": "Eat the how I eat",
+          "cat": "phrases"
+        },
+        {
+          "a": "Ganar dinero trabajando en Estados Unidos jubilarte en español",
+          "b": "Earn money working in the United States and retire in Spanish",
+          "cat": "phrases"
+        },
+        {
+          "a": "Yo añado",
+          "b": "I add",
+          "cat": "verbs"
+        },
+        {
+          "a": "Me siento triste por",
+          "b": "I feel sad about",
+          "cat": "phrases"
+        },
+        {
+          "a": "No te importa",
+          "b": "You don't care",
+          "cat": "phrases"
+        },
+        {
+          "a": "A ustedes no les importa",
+          "b": "You all don't care",
+          "cat": "phrases"
+        },
+        {
+          "a": "o sea",
+          "b": "I mean",
+          "cat": "phrases"
+        },
+        {
+          "a": "Ya tu sabe",
+          "b": "You know the deal",
+          "cat": "phrases"
+        },
+        {
+          "a": "Por cierto",
+          "b": "By the way",
+          "cat": "phrases"
+        },
+        {
+          "a": "Ya volviste a la casa?",
+          "b": "Have you returned home?",
+          "cat": "phrases"
+        },
+        {
+          "a": "Me Gusta Esto",
+          "b": "I liked that / I like this",
+          "cat": "phrases"
+        },
+        {
+          "a": "Graciosa",
+          "b": "Funny",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Cuánta plata",
+          "b": "How much money",
+          "cat": "phrases"
+        },
+        {
+          "a": "Solo para vos",
+          "b": "Only for you",
+          "cat": "phrases"
+        },
+        {
+          "a": "Primaria y secundaria",
+          "b": "1-6 & 7-12",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "Yo quiero",
+          "b": "I want",
+          "cat": "verbs"
+        },
+        {
+          "a": "yo también",
+          "b": "Me too",
+          "cat": "phrases"
+        },
+        {
+          "a": "te quiero",
+          "b": "I like you / I love you",
+          "cat": "phrases"
+        },
+        {
+          "a": "te quiero matar",
+          "b": "I want to kill you",
+          "cat": "phrases"
+        },
+        {
+          "a": "Derrite mi corazón",
+          "b": "It melts my heart",
+          "cat": "phrases"
+        },
+        {
+          "a": "Son las cosas pequeñas las que importan",
+          "b": "It's the little things that matter",
+          "cat": "phrases"
+        },
+        {
+          "a": "Quítate",
+          "b": "Get off",
+          "cat": "phrases"
+        },
+        {
+          "a": "Tú compraste",
+          "b": "You bought",
+          "cat": "verbs"
+        },
+        {
+          "a": "será",
+          "b": "Will be",
+          "cat": "verbs"
+        },
+        {
+          "a": "X (equis)",
+          "b": "Whatever",
+          "cat": "vocabulary"
+        },
+        {
+          "a": "en serio",
+          "b": "Seriously?",
+          "cat": "phrases"
+        },
+        {
+          "a": "Te molesto mucho verdad",
+          "b": "I annoy you a lot right?",
+          "cat": "phrases"
+        },
+        {
+          "a": "odio y amo",
+          "b": "I hate and love",
+          "cat": "phrases"
+        },
+        {
+          "a": "¿Puedo poner música en cola?",
+          "b": "Can I queue up music?",
+          "cat": "phrases"
+        }
+      ]
+    }
+  ],
+  "activeDataset": "spanish-core",
+  "habitList": [
+    "Healthy Sleep",
+    "Morning Diligence",
+    "Evening Diligence",
+    "Reading",
+    "Workout",
+    "Clean Eating",
+    "Save Money",
+    "Fog Free",
+    "Alcohol Free",
+    "Light Scrolling",
+    "Practice a skill"
+  ],
+  "dbCategories": [
+    "Politics & Policy",
+    "AI World",
+    "Health & Wellbeing",
+    "Self Improvement",
+    "Bucket List",
+    "Treat YoSelf"
+  ],
+  "dbSubCats": {
+    "Bucket List": [
+      "Madrid"
+    ],
+    "Self Improvement": [
+      "Website"
+    ]
+  },
+  "activeDbCat": "all",
+  "activeDbSub": "all",
+  "mbEntries": [
+    {
+      "id": "mt0ft6dv0v1m6",
+      "icon": "📌",
+      "title": "Tone, Expression & Style",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "PROSAIC: Lacking poetic beauty; mundane or dull.\n\nPANACHE (OR PANACEA CONTEXT VARIANTS): Confident, stylish flair and flamboyant elegance.\n\nPASTICHE: An artistic work or style that openly imitates another artist.\n\nBAWDY: Humorously, overtly, and indecently ribald or vulgar.\n\nVULGAR: Lacking sophistication, good taste, or proper decorum.\n\nMENAGERIE: A diverse, eclectic collection of people or items.\n\nDOSSIER: A comprehensive collection of detailed documents or reports.\n\nREAMS: Vast, excessive quantities of written text.\n\nVERVE: Vigorous energy, enthusiasm, and vitality.\n\nBONHOMIE: A warm, cheerful, and affable friendliness."
+    },
+    {
+      "id": "mt0fu2i11cytu",
+      "icon": "📌",
+      "title": "Character, Behavior & Morality",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "WONK: A deeply dedicated expert focused on granular technicalities, particularly in public policy.\n\nRAPACITY (OR RAPACIOUS): Aggressive, predatory greed and an insatiable desire to exploit resources.\n\nAVARICIOUS: Extremely greedy regarding the accumulation of wealth.\n\nINSATIABLE: Impossible to satisfy or fulfill.\n\nMAGNANIMOUS: Generous and forgiving, especially toward rivals.\n\nACQUIESCE: To accept or submit quietly and reluctantly.\n\nESCHEWING: Deliberately avoiding or shunning something.\n\nADULATION: Excessive praise, flattery, or admiration.\n\nDISPARAGE: To belittle or treat as unimportant or flawed.\n\nRECANT: To formally withdraw or disavow a previously held belief.\n\nMERCENARY: Motivated primarily or solely by financial gain.\n\nVENAL: Corrupt, dishonest, and susceptible to bribery.\n\nMENDACITY: Untruthfulness and a habitual tendency to lie.\n\nEQUANIMITY: Mental calmness and emotional composure under pressure."
+    },
+    {
+      "id": "mt0fuph91xku1",
+      "icon": "📌",
+      "title": "Legal, Policy & Procedural",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "GERMANENESS: The relevance, appropriateness, and close connection to the subject at hand.\n\nARBITRARY AND CAPRICIOUS: Administrative actions that are unreasonable or lack a rational basis.\n\nCODIFIED: Organized systematically into a formal code or written law.\n\nENUMERATED POWERS: Powers specifically granted and listed in a constitution.\n\nRESERVED POWERS: Powers not delegated to the federal government and retained by the states.\n\nCONCURRENT POWERS: Legislative powers shared simultaneously by federal and state governments.\n\nOMNIBUS: A comprehensive legislative bill combining numerous distinct subjects.\n\nPRESCRIPTIVE: Authoritatively establishing rules, standards, or directions.\n\nITERATIVE: Repeating a cycle of steps to continuously refine a result."
+    },
+    {
+      "id": "mt0fvi75eba31",
+      "icon": "📌",
+      "title": "Rhetorical Appeals & Philosophical References",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "LOGOS: Appeal to logic, reason, and factual evidence within an argument.\n\nPATHOS: Appeal to emotion, meant to create an emotional response or persuade through feeling.\n\nETHOS: Appeal to credibility, character, and ethical authority of the speaker or writer.\n\nKAFKAESQUE: Characterized by surreal, nightmarish, and bewildering bureaucratic logic.\n\nMACHIAVELLIAN: Cunning, opportunistic, and prioritizing political power over morals.\n\nORWELLIAN: Characteristic of totalitarianism, systemic surveillance, and manipulated truth.\n\nQUIXOTIC: Exceedingly idealistic, unrealistic, and impractical.\n\nPYRRHIC: Achieved at excessive, ruinous cost, rendering victory worthless.\n\nDRACONIAN: Excessively harsh, severe, and strict.\n\nSPARTAN: Simple, austere, disciplined, and lacking comfort.\n\nPYRRHIC VICTORY: A win that inflicts a devastating toll tantamount to defeat."
+    },
+    {
+      "id": "mt0fw1k6kna6s",
+      "icon": "📌",
+      "title": "Physical States & Environment",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "BEDRAGGLED: Soiled, wet, and disheveled from harsh conditions.\n\nDERELICT: Abandoned, rundown, or neglectful of duties.\n\nCACOPHONY: A harsh, unmelodious, and discordant mixture of sounds.\n\nMENSUAL: Occurring once every month; monthly.\n\nAVRILIS: Pertaining to or characteristic of the month of April.\n\nPower, Conflict & Burden\n\nDESPOTIC: Exercising absolute, tyrannical power.\n\nIMPERIOUS: Arrogantly domineering and commanding.\n\nABDICATING: Formally relinquishing power, duty, or responsibility.\n\nFEALTY: Faithful allegiance and loyalty.\n\nECCLESIASTICAL: Relating strictly to the Church or clergy.\n\nHEGEMONY: The political or cultural dominance of one group over others.\n\nEVISCERATE: To brutally criticize, dismantle, or destroy.\n\nALBATROSS: A psychological burden, persistent curse, or ongoing hindrance."
+    },
+    {
+      "id": "mt0fww6evinj2",
+      "icon": "📌",
+      "title": "Common Argument Flaws & Fallacies",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "AD HOMINEM: Attacking an opponent's character rather than their argument.\n\nSTRAW MAN: Misrepresenting or exaggerating an opponent’s argument to easily attack it.\n\nFALSE DILEMMA (FALSE DICHOTOMY): Presenting only two alternatives when other valid options exist.\n\nSLIPPERY SLOPE: Asserting a small step will inevitably trigger a catastrophic chain reaction without evidence.\n\nCIRCULAR REASONING (PETITIO PRINCIPII): An argument where the conclusion is assumed in the premise.\n\nPOST HOC ERGO PROPTER HOС: Assuming that because event B followed event A, event A caused B.\n\nHASTY GENERALIZATION: Drawing a broad conclusion based on an inadequate sample size.\n\nAPPEAL TO IGNORANCE (AD IGNORANTIAM): Claiming a proposition is true simply because it hasn't been proven false.\n\nRED HERRING: Introducing an irrelevant distraction to deflect from the original issue.\n\nBANDWAGON FALLACY (AD POPULUM): Arguing something is true simply because the majority believes it."
+    },
+    {
+      "id": "mt0fxewgy4ier",
+      "icon": "📌",
+      "title": "Solutions, Causes & Signals",
+      "category": "Lexicology",
+      "subcategory": "",
+      "url": "",
+      "notes": "CATALYST: An agent or event that triggers significant change.\n\nCONDUCIVE: Making a specific outcome favorable or likely.\n\nAMELIORATE: To improve or make a difficult situation better.\n\nPANACEA: A universal remedy or cure-all for problems.\n\nPORTEND: To serve as a warning that something negative is likely to happen."
+    }
+  ],
+  "mbCategories": [
+    "Lexicology"
+  ],
+  "mbSubCats": {
+    "Lexicology": []
+  },
+  "activeMbCat": "Lexicology",
+  "activeMbSub": "all",
+  "nbFolders": [
+    {
+      "id": "mvb4cpckvwnjn",
+      "name": "📁 Database",
+      "parent": null,
+      "color": "#3E5C76",
+      "order": 0
+    },
+    {
+      "id": "mvb4cpckefk1y",
+      "name": "Politics & Policy",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#E1739B",
+      "order": 1
+    },
+    {
+      "id": "mvb4cpckc15ls",
+      "name": "AI World",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#8C8A5E",
+      "order": 2
+    },
+    {
+      "id": "mvb4cpckg32w8",
+      "name": "Health & Wellbeing",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#3E5C76",
+      "order": 3
+    },
+    {
+      "id": "mvb4cpckbllw4",
+      "name": "Self Improvement",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#7B4B94",
+      "order": 4
+    },
+    {
+      "id": "mvb4cpck1jn9e",
+      "name": "Bucket List",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#C6A15B",
+      "order": 5
+    },
+    {
+      "id": "mvb4cpckbd25p",
+      "name": "Treat YoSelf",
+      "parent": "mvb4cpckvwnjn",
+      "color": "#2F6B54",
+      "order": 6
+    },
+    {
+      "id": "mvb4cpckf9up6",
+      "name": "Madrid",
+      "parent": "mvb4cpck1jn9e",
+      "color": "#1A1A1A",
+      "order": 7
+    },
+    {
+      "id": "mvb4cpckhosyk",
+      "name": "Website",
+      "parent": "mvb4cpckbllw4",
+      "color": "#A35738",
+      "order": 8
+    },
+    {
+      "id": "mvb4cpckcxxyd",
+      "name": "🧠 Mindbase",
+      "parent": null,
+      "color": "#7B4B94",
+      "order": 9
+    },
+    {
+      "id": "mvb4cpckklnm8",
+      "name": "Lexicology",
+      "parent": "mvb4cpckcxxyd",
+      "color": "#8C8A5E",
+      "order": 10
+    },
+    {
+      "id": "mvi67jiooeer0",
+      "name": "HVisits",
+      "parent": null,
+      "color": "#3E5C76",
+      "order": 11
+    }
+  ],
+  "nbNotes": [
+    {
+      "id": "mvb4cpckzkvqa",
+      "folder": "mvb4cpckf9up6",
+      "title": "📌 FREE Visits",
+      "html": "<p>- Tour of Congress <br>(Fridays at 12:00 PM; online prior Saturday at 1:00 PM)   <br><br>- Museo Nacional del Prado<br>(Monday–Saturday 6:00 PM–8:00 PM, Sunday 5:00 PM–7:00 PM)<br><br>- Museo Nacional Centro de Arte Reina Sofía<br>(Monday &amp; Wednesday–Saturday 7:00 PM–9:00 PM, Sunday 12:30 PM–2:30 PM; closed Tuesday)<br><br>- Thyssen-Bornemisza National Museum<br>(Mondays 12:00 PM–4:00 PM)<br><br>- National Museum of Archaeology<br>(Saturdays from 2:00 PM, Sundays 9:30 AM–3:00 PM)<br><br>- Royal Palace of Madrid<br>(Monday–Thursday 4:00 PM–6:00 PM October–March)<br><br>- El Retiro Park<br>(Daily 6:00 AM–10:00 PM fall/winter<br><br>- Sandemans New Europe Madrid Free Tour<br>(Departure slots at 10:00 AM, 11:00 AM, and 2:00 PM; tip-based)</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301652
+    },
+    {
+      "id": "mvb4cpckv8y4f",
+      "folder": "mvb4cpckf9up6",
+      "title": "📌 Dinner or Drinks",
+      "html": "<p></p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301652
+    },
+    {
+      "id": "mvb4cpckwdmp5",
+      "folder": "mvb4cpckhosyk",
+      "title": "📌 Website Additions",
+      "html": "<div class=\"nb2-check\"><span style=\"font-size: 0.95rem;\"><div class=\"nb2-check\"><span class=\"nb2-check-box\" contenteditable=\"false\">☐</span>Put in books<br></div><p><br></p></span></div><p>-Find update for mind maps<br>- Put in contacts and WHEN CONTACTED page<br>- Add good quote varity </p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164442496
+    },
+    {
+      "id": "mvb4cpcko6hea",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Tone, Expression & Style",
+      "html": "<p>PROSAIC: Lacking poetic beauty; mundane or dull.<br><br>PANACHE (OR PANACEA CONTEXT VARIANTS): Confident, stylish flair and flamboyant elegance.<br><br>PASTICHE: An artistic work or style that openly imitates another artist.<br><br>BAWDY: Humorously, overtly, and indecently ribald or vulgar.<br><br>VULGAR: Lacking sophistication, good taste, or proper decorum.<br><br>MENAGERIE: A diverse, eclectic collection of people or items.<br><br>DOSSIER: A comprehensive collection of detailed documents or reports.<br><br>REAMS: Vast, excessive quantities of written text.<br><br>VERVE: Vigorous energy, enthusiasm, and vitality.<br><br>BONHOMIE: A warm, cheerful, and affable friendliness.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301652
+    },
+    {
+      "id": "mvb4cpclg3x0w",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Character, Behavior & Morality",
+      "html": "<p>WONK: A deeply dedicated expert focused on granular technicalities, particularly in public policy.<br><br>RAPACITY (OR RAPACIOUS): Aggressive, predatory greed and an insatiable desire to exploit resources.<br><br>AVARICIOUS: Extremely greedy regarding the accumulation of wealth.<br><br>INSATIABLE: Impossible to satisfy or fulfill.<br><br>MAGNANIMOUS: Generous and forgiving, especially toward rivals.<br><br>ACQUIESCE: To accept or submit quietly and reluctantly.<br><br>ESCHEWING: Deliberately avoiding or shunning something.<br><br>ADULATION: Excessive praise, flattery, or admiration.<br><br>DISPARAGE: To belittle or treat as unimportant or flawed.<br><br>RECANT: To formally withdraw or disavow a previously held belief.<br><br>MERCENARY: Motivated primarily or solely by financial gain.<br><br>VENAL: Corrupt, dishonest, and susceptible to bribery.<br><br>MENDACITY: Untruthfulness and a habitual tendency to lie.<br><br>EQUANIMITY: Mental calmness and emotional composure under pressure.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvb4cpclenavz",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Legal, Policy & Procedural",
+      "html": "<p>GERMANENESS: The relevance, appropriateness, and close connection to the subject at hand.<br><br>ARBITRARY AND CAPRICIOUS: Administrative actions that are unreasonable or lack a rational basis.<br><br>CODIFIED: Organized systematically into a formal code or written law.<br><br>ENUMERATED POWERS: Powers specifically granted and listed in a constitution.<br><br>RESERVED POWERS: Powers not delegated to the federal government and retained by the states.<br><br>CONCURRENT POWERS: Legislative powers shared simultaneously by federal and state governments.<br><br>OMNIBUS: A comprehensive legislative bill combining numerous distinct subjects.<br><br>PRESCRIPTIVE: Authoritatively establishing rules, standards, or directions.<br><br>ITERATIVE: Repeating a cycle of steps to continuously refine a result.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvb4cpcl08uql",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Rhetorical Appeals & Philosophical References",
+      "html": "<p>LOGOS: Appeal to logic, reason, and factual evidence within an argument.<br><br>PATHOS: Appeal to emotion, meant to create an emotional response or persuade through feeling.<br><br>ETHOS: Appeal to credibility, character, and ethical authority of the speaker or writer.<br><br>KAFKAESQUE: Characterized by surreal, nightmarish, and bewildering bureaucratic logic.<br><br>MACHIAVELLIAN: Cunning, opportunistic, and prioritizing political power over morals.<br><br>ORWELLIAN: Characteristic of totalitarianism, systemic surveillance, and manipulated truth.<br><br>QUIXOTIC: Exceedingly idealistic, unrealistic, and impractical.<br><br>PYRRHIC: Achieved at excessive, ruinous cost, rendering victory worthless.<br><br>DRACONIAN: Excessively harsh, severe, and strict.<br><br>SPARTAN: Simple, austere, disciplined, and lacking comfort.<br><br>PYRRHIC VICTORY: A win that inflicts a devastating toll tantamount to defeat.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvb4cpclgqcx5",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Physical States & Environment",
+      "html": "<p>BEDRAGGLED: Soiled, wet, and disheveled from harsh conditions.<br><br>DERELICT: Abandoned, rundown, or neglectful of duties.<br><br>CACOPHONY: A harsh, unmelodious, and discordant mixture of sounds.<br><br>MENSUAL: Occurring once every month; monthly.<br><br>AVRILIS: Pertaining to or characteristic of the month of April.<br><br>Power, Conflict &amp; Burden<br><br>DESPOTIC: Exercising absolute, tyrannical power.<br><br>IMPERIOUS: Arrogantly domineering and commanding.<br><br>ABDICATING: Formally relinquishing power, duty, or responsibility.<br><br>FEALTY: Faithful allegiance and loyalty.<br><br>ECCLESIASTICAL: Relating strictly to the Church or clergy.<br><br>HEGEMONY: The political or cultural dominance of one group over others.<br><br>EVISCERATE: To brutally criticize, dismantle, or destroy.<br><br>ALBATROSS: A psychological burden, persistent curse, or ongoing hindrance.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvb4cpcl9kjy9",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Common Argument Flaws & Fallacies",
+      "html": "<p>AD HOMINEM: Attacking an opponent&#39;s character rather than their argument.<br><br>STRAW MAN: Misrepresenting or exaggerating an opponent’s argument to easily attack it.<br><br>FALSE DILEMMA (FALSE DICHOTOMY): Presenting only two alternatives when other valid options exist.<br><br>SLIPPERY SLOPE: Asserting a small step will inevitably trigger a catastrophic chain reaction without evidence.<br><br>CIRCULAR REASONING (PETITIO PRINCIPII): An argument where the conclusion is assumed in the premise.<br><br>POST HOC ERGO PROPTER HOС: Assuming that because event B followed event A, event A caused B.<br><br>HASTY GENERALIZATION: Drawing a broad conclusion based on an inadequate sample size.<br><br>APPEAL TO IGNORANCE (AD IGNORANTIAM): Claiming a proposition is true simply because it hasn&#39;t been proven false.<br><br>RED HERRING: Introducing an irrelevant distraction to deflect from the original issue.<br><br>BANDWAGON FALLACY (AD POPULUM): Arguing something is true simply because the majority believes it.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvb4cpclzo68k",
+      "folder": "mvb4cpckklnm8",
+      "title": "📌 Solutions, Causes & Signals",
+      "html": "<p>CATALYST: An agent or event that triggers significant change.<br><br>CONDUCIVE: Making a specific outcome favorable or likely.<br><br>AMELIORATE: To improve or make a difficult situation better.<br><br>PANACEA: A universal remedy or cure-all for problems.<br><br>PORTEND: To serve as a warning that something negative is likely to happen.</p>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792164301653
+    },
+    {
+      "id": "mvi67lx5itfe7",
+      "folder": "mvi67jiooeer0",
+      "title": "Untitled",
+      "html": "<p></p><div><span style=\"font-size: 15.2px;\"><br></span><span style=\"font-size: 0.95rem;\"><i>Madrid</i></span></div><div><b><span style=\"font-size: 0.95rem;\">Thursday, Oct.29</span><br></b><span style=\"font-size: 0.95rem;\">~10pm Check in</span></div><div><span style=\"font-size: 15.2px;\">-11/12pm Late dinner/ cocktail bar<br></span><b><span style=\"font-size: 0.95rem;\">Friday, Oct. 30</span></b></div><div>- 10/11am coffee &amp; park</div><div>- 3pm classes</div><div>-9pm dinner</div><div>-11pm jazz bar</div><div>-1am club?<br><span style=\"font-size: 0.95rem;\"><i><br></i></span></div><div><span style=\"font-size: 0.95rem;\"><i>Lisbon</i></span></div><div><b><span style=\"font-size: 0.95rem;\">Saturday, Oct.31</span></b></div><div>-&nbsp; Dinner</div><div>- Live music&nbsp;</div><div><span style=\"font-weight: bold; font-size: 0.95rem;\">Sunday, Nov. 1</span></div><div>- Sunday Market!</div><div>- Coffee&nbsp;</div><div>- Shopping&nbsp;<br><span style=\"font-weight: bold; font-size: 0.95rem;\">Monday, Nov.2</span><br><span style=\"font-size: 0.95rem;\"><i><br></i></span></div><div><span style=\"font-size: 0.95rem;\"><i>Madrid</i></span></div><div><span style=\"font-size: 0.95rem;\"><b>Tuesday, Nov. 3</b></span></div>",
+      "pinned": false,
+      "fav": false,
+      "tags": [],
+      "updated": 1792591417480
+    }
+  ],
+  "nbTags": [],
+  "nbMigrated": true,
+  "faceCats": [
+    "School",
+    "Work",
+    "Family",
+    "Friends",
+    "New",
+    "Senate",
+    "Madrid"
+  ],
+  "activeFaceCat": "all",
+  "bookCats": [
+    "History",
+    "AI & Tech",
+    "Anthropology",
+    "Politics",
+    "Sociology",
+    "To Start",
+    "To Finish"
+  ],
+  "activeBookCat": "all",
+  "quotes": [],
+  "homePhoto": "",
+  "hideQuickLinks": false,
+  "tabConfig": [
+    {
+      "id": "home",
+      "hidden": false
+    },
+    {
+      "id": "todo",
+      "hidden": false
+    },
+    {
+      "id": "mindbase",
+      "hidden": false
+    },
+    {
+      "id": "gcal",
+      "hidden": false
+    },
+    {
+      "id": "spanish",
+      "hidden": false
+    },
+    {
+      "id": "habits",
+      "hidden": false
+    },
+    {
+      "id": "books",
+      "hidden": false
+    },
+    {
+      "id": "faces",
+      "hidden": false
+    },
+    {
+      "id": "goals",
+      "hidden": false
+    },
+    {
+      "id": "links",
+      "hidden": false
+    }
+  ],
+  "customTabs": [],
+  "city": "Madrid",
+  "cityLat": 40.4165,
+  "cityLon": -3.70256,
+  "_cdSeeded": true,
+  "_lists_oct26": true
+}
